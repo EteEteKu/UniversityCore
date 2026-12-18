@@ -1,0 +1,19 @@
+# Кэш и параметры Visual Studio
+.vs/
+*.vsidx
+
+# Результаты сборки
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Пользовательские файлы
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Результаты тестов
+[Tt]est[Rr]esults/
+*.trx
